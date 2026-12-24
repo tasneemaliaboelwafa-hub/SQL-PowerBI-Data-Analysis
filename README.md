@@ -64,15 +64,15 @@ README.md
 ## Screenshots
 
 ### Executive Overview
-[Executive Overview](EXECUTIVE_OVERVIEW.png)
+![Executive Overview](EXECUTIVE_OVERVIEW.png)
 
 
 ### Menu & Timing
-[Menu & Timing](MENU_AND_TIMING.png)
+![Menu & Timing](MENU_AND_TIMING.png)
 
 
 ### Customers
-[Customers](CUSTOMERS.png)
+![Customers](CUSTOMERS.png)
 ## Author
 
 **Tasneem Ali**
