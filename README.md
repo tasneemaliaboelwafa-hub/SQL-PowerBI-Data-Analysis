@@ -64,13 +64,13 @@ README.md
 ## Screenshots
 
 ### Executive Overview
-![Executive Overview](screenshots/executive-overview.png)
+[Executive Overview](EXECUTIVE_OVERVIEW.png)
 
 ### Menu & Timing
-![Menu & Timing](screenshots/menu-and-timing.png)
+[Menu & Timing](MENU_AND_TIMING.png)
 
 ### Customers
-![Customers](screenshots/customers.png)
+[Customers](CUSTOMERS.png)
 
 ## Author
 
