@@ -1,6 +1,3 @@
-# SQL-PowerBI-Data-Analysis
-Data Analysis project using SQL Server and Power BI, including data exploration, SQL queries, and interactive dashboard visualization.
-Bakery Cafe – Data Analysis Project
 # Bakery Cafe - Data Analysis Project
 
 An end-to-end data analysis project on a bakery cafe dataset. The data was explored and queried in SQL Server, then modeled and visualized in an interactive Power BI dashboard.
@@ -19,9 +16,11 @@ The goal of this project was to take a raw relational dataset and turn it into s
 ## Repository Structure
 
 ```
-bakery_cafe_queries.sql      -- all SQL queries and views used in the project
-bakery_cafe_dashboard.pbix   -- Power BI dashboard file
-screenshots/                 -- dashboard page previews
+SQLQuery3 .bakeryCafe (1).sql        -- all SQL queries and views
+Tasneem ali Final  bakeryCafe.pbix   -- Power BI dashboard file
+EXECUTIVE_OVERVIEW.png
+MENU_AND_TIMING.png
+CUSTOMERS.png                        -- dashboard previews
 README.md
 ```
 
